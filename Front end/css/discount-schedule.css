@@ -1,0 +1,235 @@
+/* PBI-13: Jadwal diskon bertahap dan batas harga terendah. */
+
+.ds-builder {
+  padding: 14px;
+  border: 1px solid #1d383d;
+  border-radius: 8px;
+  background: rgba(9, 23, 29, 0.72);
+}
+
+.ds-builder-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ds-builder-head label {
+  margin-bottom: 3px;
+}
+
+.ds-hint {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ds-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ds-row {
+  display: grid;
+  grid-template-columns: 120px minmax(140px, 180px) minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid #1b343c;
+  border-radius: 7px;
+  background: var(--panel);
+}
+
+.ds-row .field {
+  min-width: 0;
+  width: 100%;
+}
+
+.ds-row-meta {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.ds-row-meta.is-warn {
+  color: var(--yellow);
+}
+
+.ds-row-meta.is-good {
+  color: #4de0b5;
+}
+
+.ds-empty-rows {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px dashed #224148;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.ds-preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #172b31;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ds-preview-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: #10252b;
+  border: 1px solid #1f3c44;
+  color: var(--text);
+  font-size: 11px;
+}
+
+.ds-product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ds-card {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel2);
+}
+
+.ds-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ds-card-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-card-title h3 {
+  margin: 0;
+  font: 700 14px Manrope, sans-serif;
+}
+
+.ds-card-sub {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ds-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: rgba(7, 18, 24, 0.55);
+  border: 1px solid #193138;
+  margin-bottom: 12px;
+}
+
+.ds-metric small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+
+.ds-metric b {
+  font: 700 13px Manrope, sans-serif;
+  color: var(--text);
+}
+
+.ds-metric b.is-active {
+  color: var(--green);
+}
+
+.ds-timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.ds-step-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #203940;
+  background: var(--panel);
+  font-size: 11px;
+}
+
+.ds-step-chip.is-active {
+  border-color: rgba(19, 213, 160, 0.45);
+  background: rgba(19, 213, 160, 0.08);
+}
+
+.ds-step-chip.is-passed {
+  opacity: 0.68;
+}
+
+.ds-step-del {
+  border: 0;
+  background: none;
+  color: #f07878;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.ds-step-del:hover {
+  color: #ffb1b1;
+}
+
+.ds-editor-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 7px;
+  background: rgba(19, 213, 160, 0.06);
+  border: 1px solid rgba(19, 213, 160, 0.18);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ds-editor-meta b {
+  color: var(--text);
+}
+
+@media (max-width: 760px) {
+  .ds-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ds-row-meta {
+    grid-column: 1 / -1;
+  }
+
+  .ds-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
